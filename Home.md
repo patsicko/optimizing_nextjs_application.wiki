@@ -20,6 +20,7 @@
 2. Enable JIT Mode
 - Enable Tailwind's Just-In-Time (JIT) mode for faster build times and smaller bundle sizes.
 js
+
 ```
 // tailwind.config.js
 module.exports = {
@@ -29,6 +30,7 @@ module.exports = {
     './components/**/*.{js,ts,jsx,tsx}',
   ],
 };
+
 ```
 
 ## Optimize CDN Usage (shadcdn)
