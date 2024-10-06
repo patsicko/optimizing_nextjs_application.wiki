@@ -32,7 +32,7 @@ module.exports = {
 ```
 
 ## Optimize CDN Usage (shadcdn)
-- Lazy Load External Assets: Use async or defer attributes to load CDN resources without blocking the main thread.
-- - Cache Control: Ensure assets served by shadcdn are cached to avoid repeated downloads
+-Lazy Load External Assets: Use async or defer attributes to load CDN resources without blocking the main thread.
+-Cache Control: Ensure assets served by shadcdn are cached to avoid repeated downloads
 
 
